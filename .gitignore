@@ -1,0 +1,21 @@
+# Virtual environment — never commit this, it's 200MB+ of binaries
+venv/
+
+# Environment variables — NEVER commit API keys
+.env
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Logs produced by our system
+logs/
+
+# Raw data files — too large for git
+data/raw/
+
+# OS files
+.DS_Store
+Thumbs.db

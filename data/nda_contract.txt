@@ -1,0 +1,24 @@
+MUTUAL NON-DISCLOSURE AGREEMENT
+
+This Mutual Non-Disclosure Agreement ("Agreement") is entered into as of January 1, 2025, between Acme Corporation ("Acme") and Beta Technologies LLC ("Beta").
+
+Section 1 - Purpose
+The parties wish to explore a potential business partnership involving proprietary software development. Each party may disclose confidential information to the other solely for evaluating this opportunity.
+
+Section 2 - Definition of Confidential Information
+Confidential Information means any non-public information disclosed by either party including but not limited to: source code, algorithms, business plans, customer lists, financial projections, trade secrets, and technical specifications. Information is not confidential if it was already publicly known or independently developed by the receiving party.
+
+Section 3 - Obligations
+Each party agrees to: hold all Confidential Information in strict confidence, not disclose it to any third party without prior written consent, use it solely for the Purpose defined above, and protect it with at least the same degree of care used for its own confidential information, but no less than reasonable care.
+
+Section 4 - Term and Termination
+This Agreement shall remain in effect for 2 years from the date of signing. Either party may terminate with 14 days written notice. Upon termination, each party shall promptly return or destroy all Confidential Information received.
+
+Section 5 - Remedies
+Each party acknowledges that breach of this Agreement may cause irreparable harm for which monetary damages would be inadequate. Therefore the non-breaching party shall be entitled to seek injunctive relief without posting bond in addition to all other available remedies.
+
+Section 6 - Governing Law
+This Agreement shall be governed by the laws of the State of Delaware. Any disputes shall be resolved exclusively in the courts of Delaware.
+
+Section 7 - No License
+Nothing in this Agreement grants either party any rights in the other party's Confidential Information except as expressly stated herein.
